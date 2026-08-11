@@ -96,14 +96,48 @@ class SkillContractTest(unittest.TestCase):
 class ReadmeTest(unittest.TestCase):
     def test_readme_contains_required_workflows(self):
         content = (ROOT / "README.md").read_text(encoding="utf-8")
-        for heading in ("安装与迁移", "初始化小说", "单章创作", "卷末维护", "普通对话式 AI", "运行测试"):
+        for heading in (
+            "一分钟安装",
+            "支持的 AI 工具",
+            "安装器用法",
+            "初始化小说",
+            "单章创作",
+            "卷末维护",
+            "安全边界",
+            "故障排查",
+            "运行测试",
+        ):
             self.assertIn(heading, content)
         for command in (
+            "curl -fsSL https://raw.githubusercontent.com/abinzhao/xiaoshuo-skill-tools/main/install.sh | bash",
+            "irm https://raw.githubusercontent.com/abinzhao/xiaoshuo-skill-tools/main/install.ps1 | iex",
+            "python3 installer.py install",
             "python3 tools/validate_project.py",
             "python3 tools/build_recall_pack.py",
             "python3 -m unittest discover -s tests -v",
         ):
             self.assertIn(command, content)
+        self.assertIn("README.en.md", content)
+        for tool in ("Claude Code", "Codex", "TRAE", "OpenCode"):
+            self.assertIn(tool, content)
+
+    def test_english_readme_covers_installation_and_workflow(self):
+        content = (ROOT / "README.en.md").read_text(encoding="utf-8")
+        for heading in (
+            "One-command install",
+            "Supported AI tools",
+            "Installer reference",
+            "Create a novel project",
+            "Chapter workflow",
+            "End-of-volume maintenance",
+            "Safety boundaries",
+            "Troubleshooting",
+            "Tests",
+        ):
+            self.assertIn(heading, content)
+        self.assertIn("README.md", content)
+        self.assertIn("python3 installer.py uninstall", content)
+        self.assertIn("Agent Skills", content)
 
 
 if __name__ == "__main__":
