@@ -1,4 +1,4 @@
-# 可迁移网络小说全流程 Skill 工具包
+# 自动化小说开发skill
 
 [简体中文](README.md) | [English](README.en.md)
 

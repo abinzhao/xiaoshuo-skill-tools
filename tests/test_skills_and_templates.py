@@ -96,6 +96,9 @@ class SkillContractTest(unittest.TestCase):
 class ReadmeTest(unittest.TestCase):
     def test_readme_contains_required_workflows(self):
         content = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertTrue(content.startswith("# 自动化小说开发skill\n"))
+        old_name = "可迁移网络小说全流程" + " Skill 工具包"
+        self.assertNotIn(old_name, content)
         for heading in (
             "一分钟安装",
             "支持的 AI 工具",
@@ -123,6 +126,7 @@ class ReadmeTest(unittest.TestCase):
 
     def test_english_readme_covers_installation_and_workflow(self):
         content = (ROOT / "README.en.md").read_text(encoding="utf-8")
+        self.assertTrue(content.startswith("# Automated Novel Development Skills\n"))
         for heading in (
             "One-command install",
             "Supported AI tools",

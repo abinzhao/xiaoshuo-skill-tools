@@ -1,4 +1,4 @@
-# 可迁移网络小说全流程 Skill 工具包 Implementation Plan
+# 自动化小说开发skill Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
@@ -2141,7 +2141,7 @@ Expected: `README.md` 不存在。
 - [ ] **Step 3: 编写 README**
 
 ````markdown
-# 可迁移网络小说全流程 Skill 工具包
+# 自动化小说开发skill
 
 以 Markdown Skill、Prompt 和小说项目文件为核心的长篇网络小说创作工作流。工具包不依赖数据库、向量服务、云存储或特定 AI 供应商。
 

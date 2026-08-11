@@ -1,4 +1,4 @@
-# 可迁移网络小说全流程 Skill 工具包设计
+# 自动化小说开发skill设计
 
 ## 1. 文档状态
 
@@ -546,4 +546,3 @@ python3 tools/check_consistency.py tests/fixtures/conflict-project
 6. 实现章节生命周期工具与端到端样例。
 7. 执行功能、可移植性和长篇规模验证。
 8. 完成 README 和跨 AI 工具使用说明。
-

@@ -1,4 +1,4 @@
-# Portable End-to-End Web Novel Skill Toolkit
+# Automated Novel Development Skills
 
 [简体中文](README.md) | [English](README.en.md)
 
